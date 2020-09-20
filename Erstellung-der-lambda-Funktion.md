@@ -1,3 +1,4 @@
+# Erstellung der Funktion
 Um die Lambdafunktion in Amazon AWS Konsole zu erstellen, wurde ein „AWS edukative Konto“ benötigt. Der Zugriff auf das AWS edukative Konto wird gewährt in dem sich mithilfe eines Users und Password angemeldet wird. Nach erfolgreicher Anmeldung wird den AWS Dienst Lambda ausgewählt.
 ![aws_1](https://user-images.githubusercontent.com/58879759/93714564-dd382600-fb63-11ea-9340-d3177c4b8353.JPG)
 Es wird ein neues Fenster geöffnet. In diesem Fenster wird auf "create function" geklickt.
@@ -20,6 +21,51 @@ Der Java Händler wird nun konfiguriert. Es handelt sich um die Hauptklasse, die
 ![aws_10](https://user-images.githubusercontent.com/58879759/93715414-6dc53500-fb69-11ea-8f20-17238f1b5433.JPG)
 Die Hauptklasse de.hhz.alexa.calender.CalendarStreamHandler wird eingegeben.
 ![aws_11](https://user-images.githubusercontent.com/58879759/93715458-a36a1e00-fb69-11ea-82ea-ff01d016ab1f.JPG)
+Mit dem Klick auf „save“ wird die Konfiguration gespeichert.
+
+# Erstellung der Rechte für den Zugriff auf die Datenbank
+Damit die Lambda Funktion auf die Datenbank zugriffen kann, muss dazu Rechte erstellt und vergeben werden.
+Dazu wird unter den Reiter „service“  AIM ausgewählt.
+![aws_12](https://user-images.githubusercontent.com/58879759/93715702-38214b80-fb6b-11ea-97e5-4d388e25fac0.JPG)
+Als nächstes wird unter „access management“ auf „policies“ geklickt. Um eine neue Rechte zu erstellen, wird auf dem „create policy“ geklickt. Damit die Lambdafunktion die Datenbanktabelle „Events“ lesen, schreiben, aktualisieren und löschen kann wird die folgenden Regeln in JSON Editor eingefügt. Die Datenbanktabelle wird später erstellt.
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "dynamodb:BatchGetItem",
+                "dynamodb:BatchWriteItem",
+                "dynamodb:PutItem",
+                "dynamodb:DeleteItem",
+                "dynamodb:Scan",
+                "dynamodb:Query",
+                "dynamodb:UpdateItem",
+                "dynamodb:DeleteTable",
+                "logs:PutLogEvents",
+                "dynamodb:CreateTable",
+                "logs:CreateLogStream",
+                "dynamodb:DescribeTable",
+                "dynamodb:GetItem"
+            ],
+            "Resource": [
+                "arn:aws:logs:us-east-1:473568582160:*",
+                "arn:aws:dynamodb:us-east-1:473568582160:table/Events"
+            ]
+        },
+        {
+            "Sid": "VisualEditor1",
+            "Effect": "Allow",
+            "Action": "logs:CreateLogGroup",
+            "Resource": "*"
+        }
+    ]
+}
+ Die grün markiert ID ist die User-ID. Diese ein Teil der ID von der Lambda Funktion.
+![aws_13](https://user-images.githubusercontent.com/58879759/93715808-e4fbc880-fb6b-11ea-8d5d-8cf2c43e3ff4.JPG)
+
+
 
 
 
