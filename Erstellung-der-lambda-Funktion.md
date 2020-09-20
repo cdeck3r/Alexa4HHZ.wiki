@@ -67,8 +67,19 @@ Als nächstes wird unter „access management“ auf „policies“ geklickt. Um
 ![aws_13](https://user-images.githubusercontent.com/58879759/93715808-e4fbc880-fb6b-11ea-8d5d-8cf2c43e3ff4.JPG)
 Mit dem Klick auf „Review policy“ wird der Name der Richtlinie eingegeben. Als Name wurde „dynamoDbPolicy“ vergeben. Mit dem Klick auf „create policy“ wird die Richtlinie erstellt.
 ![aws_14](https://user-images.githubusercontent.com/58879759/93716151-58063e80-fb6e-11ea-8209-c1f9575c1699.JPG)
-Als nächstes wird eine Rolle erstellt, die diese Richtlinie verwenden wird. Dazu wird unter „access management“ den Reiter „Role“ ausgewählt. Dann wird auf „create role“ gekickt.
+Als nächstes wird eine Rolle erstellt, die diese Richtlinie verwenden wird. Dazu wird unter „access management“ den Reiter „Role“ ausgewählt. Dann wird auf „create role“ geklickt. Es öffnet sich ein Fenster. Der Type der Entität wird ausgewählt und dann auf "next permission" geklickt. Siehe nachfolgende Abbildung.
 ![aws_15](https://user-images.githubusercontent.com/58879759/93716243-f98d9000-fb6e-11ea-9815-e002ef9b9c41.JPG)
+
+Im nächsten Fenster wird die oben erstellte Richtlinie „dynamoDbPolicy“ gesucht und ausgewählt. 
+![aws_16](https://user-images.githubusercontent.com/58879759/93716597-0b703280-fb71-11ea-9ce4-99d241bd3a59.JPG)
+Mit dem Klick Auf „next Tag“ dann auf „review“ wird Zur Rollendetail geführt.
+![aws_17](https://user-images.githubusercontent.com/58879759/93716629-25aa1080-fb71-11ea-996e-6b2217066663.JPG)
+Im Feld „name“ wird der Name myAlexa4HHZLambdaRole zur Rolle vergeben. Mit dem Klick auf „create role“ wird die Regel erstellt. 
+![aws_18](https://user-images.githubusercontent.com/58879759/93716674-728de700-fb71-11ea-8f71-75831064609b.JPG)
+Zum Schluss wird die Regel in die oben erstellte Lambdafunktion unter dem Menu Punkt „Basic Settings“ hinzugefügt. Mit dem Klick auf „save“ wird die Konfiguration gespeichert.
+
+
+
 
 
 
