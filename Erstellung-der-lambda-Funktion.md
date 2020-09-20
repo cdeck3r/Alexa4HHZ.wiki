@@ -77,6 +77,21 @@ Mit dem Klick Auf „next Tag“ dann auf „review“ wird Zur Rollendetail gef
 Im Feld „name“ wird der Name myAlexa4HHZLambdaRole zur Rolle vergeben. Mit dem Klick auf „create role“ wird die Regel erstellt. 
 ![aws_18](https://user-images.githubusercontent.com/58879759/93716674-728de700-fb71-11ea-8f71-75831064609b.JPG)
 Zum Schluss wird die Regel in die oben erstellte Lambdafunktion unter dem Menu Punkt „Basic Settings“ hinzugefügt. Mit dem Klick auf „save“ wird die Konfiguration gespeichert.
+# Erstellung der Datenbanktabelle
+Um die Datenbanktabelle zu erstellen wir in AWS Konsole den Dienst DynamoDB ausgewählt.
+![aws_19](https://user-images.githubusercontent.com/58879759/93716984-19bf4e00-fb73-11ea-80cb-a917f5ed961c.JPG)
+Dann wird auf „create table“ gekickt. Als Name der Datenbanktabelle wird „Events“ ausgewählt. Als primäre Schlüssel wurde „id“ eingegeben und „userEmail“ als Sortierungsschlüssel.
+![aws_20](https://user-images.githubusercontent.com/58879759/93717029-60ad4380-fb73-11ea-9422-fda7e2153a9e.JPG)
+Mit dem Klick auf „create“ wird die Tabelle erstellt.
+# Upload der Java Applikation
+Nachdem die Lambdafunktion erstellt und konfiguriert wurde, wurde die Java Applikation hochgeladen. Dazu wurde in AWS Konsole die oben erstellte Lambdafunktion ausgewählt. 
+![aws_21](https://user-images.githubusercontent.com/58879759/93717144-1b3d4600-fb74-11ea-8b19-3d592a992943.JPG)
+Unter dem drop down Menu „action“, wird „upload a file .zip or .jar“ ausgewählt. Mit dem Klick auf „Upload“ wurde die .jar Datei auf dem PC ausgewählt. Mit dem Klick auf „save“ wird die Applikation hochgeladen.
+![aws_22](https://user-images.githubusercontent.com/58879759/93717161-390aab00-fb74-11ea-8ac0-63024a92209f.JPG)
+
+
+
+
 
 
 
