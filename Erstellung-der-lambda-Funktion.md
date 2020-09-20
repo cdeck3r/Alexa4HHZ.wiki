@@ -87,7 +87,7 @@ Mit dem Klick auf „create“ wird die Tabelle erstellt.
 Nachdem die Lambdafunktion erstellt und konfiguriert wurde, wurde die Java Applikation hochgeladen. Dazu wurde in AWS Konsole die oben erstellte Lambdafunktion ausgewählt. 
 ![aws_21](https://user-images.githubusercontent.com/58879759/93717144-1b3d4600-fb74-11ea-8b19-3d592a992943.JPG)
 Unter dem drop down Menu „action“, wird „upload a file .zip or .jar“ ausgewählt. Mit dem Klick auf „Upload“ wurde die .jar Datei auf dem PC ausgewählt. Mit dem Klick auf „save“ wird die Applikation hochgeladen.
-![aws_22](https://user-images.githubusercontent.com/58879759/93717161-390aab00-fb74-11ea-8ac0-63024a92209f.JPG)
+![aws_23](https://user-images.githubusercontent.com/58879759/93717283-1af17a80-fb75-11ea-9824-e64e11e7d882.JPG)
 
 
 
