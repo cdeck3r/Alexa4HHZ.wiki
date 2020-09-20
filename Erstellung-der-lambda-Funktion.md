@@ -1,0 +1,1 @@
+Um die Lambda Funktion in Amazon AWS Konsole zu erstellen, wurde ein „AWS edukative Konto“ benötigt. Der Zugriff auf das AWS edukative Konto wird gewährt in dem sich mit Hilfe eines Users und Password angemeldet wird. Nach erfolgreicher Anmeldung wird den AWS Dienst Lambda ausgewählt.
