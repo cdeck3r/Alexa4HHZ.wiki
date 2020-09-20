@@ -28,7 +28,7 @@ Damit die Lambda Funktion auf die Datenbank zugriffen kann, muss dazu Rechte ers
 Dazu wird unter den Reiter „service“  AIM ausgewählt.
 ![aws_12](https://user-images.githubusercontent.com/58879759/93715702-38214b80-fb6b-11ea-97e5-4d388e25fac0.JPG)
 Als nächstes wird unter „access management“ auf „policies“ geklickt. Um eine neue Rechte zu erstellen, wird auf dem „create policy“ geklickt. Damit die Lambdafunktion die Datenbanktabelle „Events“ lesen, schreiben, aktualisieren und löschen kann wird die folgenden Regeln in JSON Editor eingefügt. Die Datenbanktabelle wird später erstellt.
-{
+```{
     "Version": "2012-10-17",
     "Statement": [
         {
@@ -62,6 +62,7 @@ Als nächstes wird unter „access management“ auf „policies“ geklickt. Um
         }
     ]
 }
+```
  Die grün markiert ID ist die User-ID. Diese ein Teil der ID von der Lambda Funktion.
 ![aws_13](https://user-images.githubusercontent.com/58879759/93715808-e4fbc880-fb6b-11ea-8d5d-8cf2c43e3ff4.JPG)
 
