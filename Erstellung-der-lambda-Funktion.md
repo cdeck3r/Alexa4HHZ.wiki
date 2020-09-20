@@ -14,5 +14,12 @@ Diese Skill ID wird vom Alexa Developer Konsole kopiert. Siehe nachfolgende Abbi
 ![aws_6](https://user-images.githubusercontent.com/58879759/93715051-1cb44180-fb67-11ea-8b01-343a64e95cba.JPG)
  Im nächsten Schritt wird die ID der Lambda Funktion im von der AWS Konsole kopiert.Diese wird in Alexa Developer Konsole eingegeben.
 ![aws_8](https://user-images.githubusercontent.com/58879759/93715222-64879880-fb68-11ea-91dc-bdf06d4a4859.JPG)
+Dazu wird in Alexa Developer Konsole den Reiter „endpoint“ ausgewählt und im Feld „Default Region“ eingegeben. Mit dem Klick auf „save endpoints“ wird die Konfiguration gespeichert.
+![aws_9](https://user-images.githubusercontent.com/58879759/93715314-de1f8680-fb68-11ea-9037-2f58a782922e.JPG)
+Der Java Händler wird nun konfiguriert. Es handelt sich um die Hauptklasse, die gestartet wird, wenn die Lambdafunktion getriggert wird. Für diese Einstellung wird in AWS Konsole nach unten zu „Basisc Settings“ gescrollt und auf „edit“ geklickt.
+![aws_10](https://user-images.githubusercontent.com/58879759/93715414-6dc53500-fb69-11ea-8f20-17238f1b5433.JPG)
+Die Hauptklasse de.hhz.alexa.calender.CalendarStreamHandler wird eingegeben.
+![aws_11](https://user-images.githubusercontent.com/58879759/93715458-a36a1e00-fb69-11ea-82ea-ff01d016ab1f.JPG)
+
 
 
