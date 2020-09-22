@@ -82,7 +82,7 @@ Um die Datenbanktabelle "Events" zu erstellen, wird zunächst in AWS Konsole den
 Danach wird auf „create table“ gekickt. Als Tabellenname wird „Events“ eingegeben. Als primäre Schlüssel wird „id“ eingegeben und „userEmail“ als Sortierungsschlüssel.
 ![aws_20](https://user-images.githubusercontent.com/58879759/93717029-60ad4380-fb73-11ea-9422-fda7e2153a9e.JPG)
 Zum schluss wird die Tabelle erstellt indem auf „create“ geklickt wird.
-# Hochladen der Java Applikation
+# Hochladen der Backend Applikation
 Nachdem die Lambdafunktion erstellt und konfiguriert ist, wird die Java Applikation fur die Funktion hochgeladen. Dazu wird in AWS Konsole die oben erstellte Lambdafunktion ausgewählt. 
 ![aws_21](https://user-images.githubusercontent.com/58879759/93717144-1b3d4600-fb74-11ea-8b19-3d592a992943.JPG)
 Im drop down Menu „action“, wird „upload a file .zip or .jar“ ausgewählt. Mit dem Klick auf „Upload“ wird die .jar soll die JAR Datei auf dem PC ausgewählt werden. Mit dem Klick auf „save“ wird die Applikation hochgeladen.
